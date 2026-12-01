@@ -57,7 +57,7 @@ gives up (session_ended), answer with what you have.
 """
 
 HANDS_CANDIDATES = (
-    Path.home() / "Programming" / "human-robot-cli" / ".venv" / "bin" / "hands",
+    Path.home() / "Projects" / "tools" / "borrowed-hands" / ".venv" / "bin" / "hands",
     Path.home() / ".local" / "bin" / "hands",
 )
 
